@@ -1,0 +1,110 @@
+body {
+        font-family: "Poppins", sans-serif;
+        background: #121212;
+        color: #f2f2f2;
+    }
+
+    /* Navbar */
+    .navbar {
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(12px);
+    }
+    .nav-link {
+    color: #e5e5e5 !important;
+    padding: auto;
+    margin: auto 50px;
+    justify-content: center;
+    transition: 0.3s;
+    }
+    .nav-link:hover {
+    color: #00eaff !important;
+    transform: translateY(-2px);
+    inline-size: max-content;
+    box-shadow: 0 0 10px #0084ff83;
+    }
+
+    /* Hero */
+    .hero {
+    background: url("img/pcgaming.jpg")
+    center/cover no-repeat;
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    }
+    .hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    }
+    .hero-content {
+    position: relative;
+    z-index: 1;
+    }
+    
+   
+    #btn1 {
+        margin: 10px;
+    animation: bounce 0.5s infinite alternate;
+
+    }
+  @keyframes bounce {
+    from { transform: translateY(0); }
+    to   { transform: translateY(-20px); }
+}
+    
+    /* Products */
+    .product-card {
+    background: #1a1a1a;
+    border: 1px solid #222;
+    border-radius: 10px;
+    transition: 0.3s;
+    }
+    .product-card:hover {
+    transform: translateY(-5px);
+    border-color: #00eaff;
+    box-shadow: 0 0 15px #00eaff;
+    }
+
+    .about-section {
+  background: linear-gradient(135deg, #0000b465, #6c41b167);
+  color: #fff;
+  padding: 80px 20px;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+}
+
+.about-section h2 {
+  color: #ffffff;
+  margin-bottom: 20px;
+  font-size: 2.5rem;
+  letter-spacing: 1px;
+}
+
+.about-section p {
+  color: #dcdcdc;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.8;
+  font-size: 1.1rem;
+}
+
+    /* Contact */
+    #contact input,
+    #contact textarea {
+    background: #ffffff;
+    color: #000000;
+    border: 1px solid #8c00ff;
+    
+    }
+
+    /* Footer */
+    footer {
+    background: #111;
+    padding: 20px;
+    text-align: center;
+    border-top: 1px solid #222;
+    }

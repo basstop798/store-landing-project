@@ -1,0 +1,24 @@
+# Ignore system files
+.DS_Store
+Thumbs.db
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE/editor folders
+.vscode/
+.idea/
+
+# OS generated files
+*.log
+.cache/
+
+# Mac & Linux swap
+*~
+# X11
+.Xauthority
+
+# Ignore user-specific files
+.bash_history
